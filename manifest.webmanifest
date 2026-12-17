@@ -1,0 +1,1 @@
+{"background_color":"#f4f4f1","description":"Controla tus gastos e ingresos. Tus datos se guardan en tu dispositivo.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"lang":"es","name":"Control de gastos e ingresos","scope":".","short_name":"Gastos","start_url":".","theme_color":"#173f2c"}
